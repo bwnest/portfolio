@@ -11,7 +11,7 @@ This portfolio is a statically generated Astro site. Cloudflare runs Node.js onl
 - Cloudflare Pages project: `bwinkeler-site` (active)
 - Custom domain: active
 
-The Pages project was recreated as `bwinkeler-site` on 2026-12-25. A Pages project cannot change its GitHub owner, so the original `bwinkeler-portfolio` project stopped receiving pushes after the repository moved to the `bwnest` organization; it no longer has a custom domain and can be deleted.
+The Pages project was recreated as `bwinkeler-site` on 2026-12-25. A Pages project cannot change its GitHub owner, so the original `bwinkeler-portfolio` project stopped receiving pushes after the repository moved to the `bwnest` organization; it was deleted the same day.
 
 ## 1. Prepare the Git branch
 
