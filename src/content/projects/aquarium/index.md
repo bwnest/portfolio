@@ -9,7 +9,7 @@ tags:
   - React
   - PWA
   - webOS
-repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-aquarium"
+repositoryUrl: "https://github.com/bwnest/aquarium"
 demoUrl: "https://aquarium.bwinkeler.com"
 cover: "./tv-aquarium.webp"
 coverAlt: "The Aquarium TV screen: a turtle, an orange fish, a green fish, a pink jellyfish and other children's drawings swimming in an animated underwater scene."

@@ -9,7 +9,7 @@ tags:
   - Web Audio
   - PWA
   - Vite
-repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-music-practice"
+repositoryUrl: "https://github.com/bwnest/practice"
 demoUrl: "https://practice.bwinkeler.com"
 cover: "./session.webp"
 coverAlt: "A running practice session: a 20:52 total timer, the current activity timer, a metronome at 80 BPM with the downbeat lit, and the activity instructions."

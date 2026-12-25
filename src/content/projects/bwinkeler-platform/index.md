@@ -8,7 +8,7 @@ tags:
   - Accessibility
   - Cloudflare Pages
 featured: true
-repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-portfolio"
+repositoryUrl: "https://github.com/bwnest/portfolio"
 demoUrl: "https://bwinkeler.com"
 cover: "./home.webp"
 coverAlt: "The bwinkeler.com home page in the dark theme: portrait, introduction, social links and the start of the experience list."

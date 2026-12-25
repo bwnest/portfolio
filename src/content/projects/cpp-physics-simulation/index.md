@@ -8,7 +8,7 @@ tags:
   - Raylib
   - Dear ImGui
   - GoogleTest
-repositoryUrl: "https://github.com/brunowinkeler/cpp-physics-simulation"
+repositoryUrl: "https://github.com/bwnest/cpp-physics-simulation"
 cover: "../physics-lab/ballistics.webp"
 coverAlt: "The ballistics simulation running in the browser: a parabolic trajectory with apex and range markers above the ground line, and launch parameters on the right."
 screenshots:

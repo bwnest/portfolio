@@ -9,7 +9,7 @@ tags:
   - PWA
   - Vite
   - Cloudflare Pages
-repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-keyplay"
+repositoryUrl: "https://github.com/bwnest/keyplay"
 demoUrl: "https://play.bwinkeler.com"
 cover: "./play-rainbow.webp"
 coverAlt: "KeyPlay in the Rainbow theme: large colorful letters and digits, emoji stars and balloons, and two pink trails painted on a deep violet stage."

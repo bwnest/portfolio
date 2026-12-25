@@ -9,7 +9,7 @@ tags:
   - Astro
   - TypeScript
   - Cloudflare Pages
-repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-physics"
+repositoryUrl: "https://github.com/bwnest/physics"
 demoUrl: "https://physics.bwinkeler.com"
 cover: "./double-pendulum.webp"
 coverAlt: "Pendulum Lab running a double pendulum, with colored trails drawn on the canvas and the HTML control panel on the right."

@@ -9,7 +9,7 @@ tags:
   - PostgreSQL
   - WebSockets
   - Docker
-repositoryUrl: "https://github.com/brunowinkeler/bwinkeler-lists"
+repositoryUrl: "https://github.com/bwnest/lists"
 demoUrl: "https://lists.bwinkeler.com"
 cover: "./lists-overview.webp"
 coverAlt: "Listly overview: a form to create a list, two pinned lists and four more list tiles with task or simple badges and owner or editor roles."

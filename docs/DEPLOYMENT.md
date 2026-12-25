@@ -4,7 +4,7 @@ This portfolio is a statically generated Astro site. Cloudflare runs Node.js onl
 
 ## Current deployment state
 
-- Repository: https://github.com/brunowinkeler/bwinkeler-portfolio
+- Repository: https://github.com/bwnest/portfolio
 - GitHub default branch: `main`
 - Cloudflare production branch: `main`
 - Production domain: `bwinkeler.com`
@@ -30,7 +30,7 @@ Do not push directly to `main` merely to obtain a preview.
 3. Select **Create application**.
 4. Select **Pages**.
 5. Select **Import an existing Git repository** or **Connect to Git**.
-6. Authorize the Cloudflare Pages GitHub application for `brunowinkeler/bwinkeler-portfolio`.
+6. Install the Cloudflare Workers and Pages GitHub application on the `bwnest` organization and authorize it for `bwnest/portfolio`.
 7. Select that repository and choose **Begin setup**.
 
 Use these settings for the first deployment:
