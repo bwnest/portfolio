@@ -8,8 +8,10 @@ This portfolio is a statically generated Astro site. Cloudflare runs Node.js onl
 - GitHub default branch: `main`
 - Cloudflare production branch: `main`
 - Production domain: `bwinkeler.com`
-- Cloudflare Pages project: active
+- Cloudflare Pages project: `bwinkeler-site` (active)
 - Custom domain: active
+
+The Pages project was recreated as `bwinkeler-site` on 2026-12-25. A Pages project cannot change its GitHub owner, so the original `bwinkeler-portfolio` project stopped receiving pushes after the repository moved to the `bwnest` organization; it no longer has a custom domain and can be deleted.
 
 ## 1. Prepare the Git branch
 
@@ -30,14 +32,14 @@ Do not push directly to `main` merely to obtain a preview.
 3. Select **Create application**.
 4. Select **Pages**.
 5. Select **Import an existing Git repository** or **Connect to Git**.
-6. Install the Cloudflare Workers and Pages GitHub application on the `bwnest` organization and authorize it for `bwnest/portfolio`.
+6. Select **+ Add account**, choose the `bwnest` organization and install the Cloudflare Workers and Pages GitHub application from this flow, limited to `bwnest/portfolio`. Installing it only from GitHub does not link the installation to the Cloudflare account, and pushes then trigger no builds.
 7. Select that repository and choose **Begin setup**.
 
 Use these settings for the first deployment:
 
 | Setting | Value |
 |---|---|
-| Project name | `bwinkeler-portfolio` or another available name |
+| Project name | `bwinkeler-site` or another available name |
 | Production branch | `main` |
 | Framework preset | `Astro` |
 | Build command | `npm run build` |
@@ -45,7 +47,7 @@ Use these settings for the first deployment:
 | Root directory | leave empty |
 | Environment variables | none required |
 
-The project name determines the temporary address, for example `bwinkeler-portfolio.pages.dev`.
+The project name determines the temporary address, for example `bwinkeler-site.pages.dev`.
 
 The repository contains `.node-version`, so the Pages build uses the same Node.js version validated locally and in CI. Cloudflare Pages v3 does not reliably infer Node.js from `package.json` engines alone.
 
